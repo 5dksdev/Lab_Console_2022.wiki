@@ -24,4 +24,4 @@ Welcome to the Lab_Console_2022 wiki!
 
 # Document Links
 
-[Test] (https://github.com/5dksdev/Lab_Console_2022/wiki)
+[Test](https://github.com/5dksdev/Lab_Console_2022/wiki)
