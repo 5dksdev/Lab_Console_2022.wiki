@@ -20,7 +20,7 @@ Welcome to the Lab_Console_2022 wiki!
 
 * Term 1
 * Term 2
- * Term 2-1
+  * Term 2-1
 
 # Document Links
 
